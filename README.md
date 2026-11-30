@@ -7,7 +7,7 @@ Este repositório guarda os relatórios, o calendário de conteúdo, os roteiros
 | Pasta | Para que serve |
 |---|---|
 | `config/account.md` | Contas conectadas, nicho, voz da marca e regras de autonomia |
-| `reports/` | Relatórios semanais de métricas (Instagram, TikTok, Facebook) |
+| `reports/` | Relatórios quinzenais de métricas (Instagram, TikTok, Facebook) |
 | `content/calendar/` | Plano semanal de posts |
 | `content/scripts/` | Roteiros de Reels e legendas |
 | `competitors/` | Lista de concorrentes e relatórios de tendências |
@@ -16,7 +16,7 @@ Este repositório guarda os relatórios, o calendário de conteúdo, os roteiros
 
 ## Fluxo
 
-1. **Segunda de manhã**: relatório semanal em `reports/`.
+1. **Dias 14 e 28, de manhã**: relatório quinzenal em `reports/`.
 2. **Quarta**: relatório de concorrentes e tendências em `competitors/reports/`.
 3. **Sexta**: plano da semana seguinte em `content/calendar/`, com roteiros prontos e itens adicionados em `approvals/queue.md`.
 4. **Você aprova** marcando os itens na fila.
