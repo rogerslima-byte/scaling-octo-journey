@@ -21,6 +21,15 @@ Os arquivos de mídia (vídeo ou imagem) precisam ser fornecidos por você. O Me
 - [ ] 05/12, Reels: O erro do lanche da tarde
 - [ ] 06/12, Reels: Ponte de glúteo em casa
 
+## Semana 2026-W50
+
+- [ ] 08/12, Reels: Remada sentida só no braço. Roteiro em `content/calendar/2026-W50.md`
+- [ ] 09/12, Carrossel: Dezembro sem culpa, o mínimo para manter a constância
+- [ ] 10/12, Reels: Semana com confraternização
+- [ ] 11/12, Stories: Qual adaptação você quer ver testada
+- [ ] 12/12, Reels: Step-up com impulso
+- [ ] 13/12, Reels: Dia de confraternização
+
 ## Já agendados
 
 (nenhum)
