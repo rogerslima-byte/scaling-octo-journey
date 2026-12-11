@@ -30,6 +30,15 @@ Os arquivos de mídia (vídeo ou imagem) precisam ser fornecidos por você. O Me
 - [ ] 12/12, Reels: Step-up com impulso
 - [ ] 13/12, Reels: Dia de confraternização
 
+## Semana 2026-W51
+
+- [ ] 15/12, Reels: Mais carga ou melhor execução? Roteiro em `content/calendar/2026-W51.md`
+- [ ] 16/12, Carrossel: Cardio antes ou depois da musculação
+- [ ] 17/12, Reels: Joelho caindo para dentro no afundo
+- [ ] 18/12, Stories: Qual exercício você quer que eu corrija
+- [ ] 19/12, Reels: Viagem de fim de ano sem equipamento
+- [ ] 20/12, Reels: Hidratação no calor de dezembro
+
 ## Já agendados
 
 (nenhum)
